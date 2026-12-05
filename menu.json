@@ -5,7 +5,7 @@
   "logo": "",
   "cover": "",
   "currency": "₺",
-  "accent": "#b3261e",
+  "accent": "#00ffff",
   "theme": "auto",
   "announcement": "Hoş geldiniz! Günün çorbası için garsonumuza sorun.",
   "wifiName": "",
@@ -432,6 +432,33 @@
      "options": [],
      "img": "",
      "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "cmxb09thkupu",
+   "name": "بيتزا",
+   "icon": "🍕",
+   "hidden": false,
+   "items": [
+    {
+     "id": "imxb0a64lzbx",
+     "name": "بيتزا اكسترا شدر",
+     "desc": "",
+     "price": 100,
+     "options": [
+      {
+       "label": "حجم عائلي",
+       "price": 150
+      }
+     ],
+     "img": "",
+     "tags": [
+      "populer"
+     ],
      "allergens": [],
      "soldOut": false,
      "hidden": false
