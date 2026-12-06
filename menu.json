@@ -20,6 +20,13 @@
  },
  "categories": [
   {
+   "id": "cmxbxbbbv1j4",
+   "name": "burger",
+   "icon": "🍔",
+   "hidden": false,
+   "items": []
+  },
+  {
    "id": "c6",
    "name": "İçecekler",
    "icon": "🥤",
@@ -81,13 +88,6 @@
    ]
   },
   {
-   "id": "cmxbxbbbv1j4",
-   "name": "burger",
-   "icon": "🍔",
-   "hidden": false,
-   "items": []
-  },
-  {
    "id": "cmxbxdu8yhqv",
    "name": "kampanyalar",
    "icon": "🍽",
@@ -126,12 +126,12 @@
      "hidden": false
     },
     {
-     "id": "imxbysxq4si2",
-     "name": "patates kızartması 100 gr",
+     "id": "imxbz0bx8c77",
+     "name": "klasik takos",
      "desc": "",
-     "price": 100,
+     "price": 225,
      "options": [],
-     "img": "images/mxbytfv7.jpg",
+     "img": "images/mxbzi0kf.jpg",
      "tags": [],
      "allergens": [],
      "soldOut": true,
@@ -150,12 +150,12 @@
      "hidden": false
     },
     {
-     "id": "imxbz0bx8c77",
-     "name": "klasik takos",
+     "id": "imxbysxq4si2",
+     "name": "patates kızartması 100 gr",
      "desc": "",
-     "price": 225,
+     "price": 100,
      "options": [],
-     "img": "images/mxbzi0kf.jpg",
+     "img": "images/mxbytfv7.jpg",
      "tags": [],
      "allergens": [],
      "soldOut": true,
