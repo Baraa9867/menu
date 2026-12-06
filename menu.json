@@ -143,6 +143,18 @@
      "allergens": [],
      "soldOut": true,
      "hidden": false
+    },
+    {
+     "id": "imxbz0bx8c77",
+     "name": "klasik takos",
+     "desc": "",
+     "price": 225,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
     }
    ]
   }
