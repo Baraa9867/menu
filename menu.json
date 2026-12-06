@@ -36,6 +36,18 @@
      "allergens": [],
      "soldOut": true,
      "hidden": false
+    },
+    {
+     "id": "imxbymgz5smb",
+     "name": "Pepsi 330ml",
+     "desc": "",
+     "price": 80,
+     "options": [],
+     "img": "images/mxbymk2c.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
     }
    ]
   },
