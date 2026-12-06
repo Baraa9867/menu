@@ -131,6 +131,18 @@
      "allergens": [],
      "soldOut": true,
      "hidden": false
+    },
+    {
+     "id": "imxbyzh2ut1a",
+     "name": "cheddarlı takos",
+     "desc": "",
+     "price": 275,
+     "options": [],
+     "img": "images/mxbz04fr.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
     }
    ]
   }
