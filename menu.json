@@ -52,6 +52,26 @@
      "hidden": false
     }
    ]
+  },
+  {
+   "id": "cmxbygt2jle0",
+   "name": "menü",
+   "icon": "🍽",
+   "hidden": false,
+   "items": [
+    {
+     "id": "imxbygzsiuhf",
+     "name": "çıtır rol",
+     "desc": "",
+     "price": 225,
+     "options": [],
+     "img": "images/mxbyh4ny.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
   }
  ]
 }
