@@ -189,6 +189,18 @@
      "allergens": [],
      "soldOut": false,
      "hidden": false
+    },
+    {
+     "id": "imxc0sfmlqua",
+     "name": "su 500ml",
+     "desc": "",
+     "price": 40,
+     "options": [],
+     "img": "images/mxc0sjvk.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
     }
    ]
   },
