@@ -439,6 +439,13 @@
    ]
   },
   {
+   "id": "cmxbxbbbv1j4",
+   "name": "burger",
+   "icon": "🍔",
+   "hidden": false,
+   "items": []
+  },
+  {
    "id": "cmxb09thkupu",
    "name": "بيتزا",
    "icon": "🍕",
@@ -473,6 +480,26 @@
      "tags": [],
      "allergens": [],
      "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "cmxbxdu8yhqv",
+   "name": "kampanyalar",
+   "icon": "🍽",
+   "hidden": false,
+   "items": [
+    {
+     "id": "imxbxijb638y",
+     "name": "menüler ve kampanyalar",
+     "desc": "",
+     "price": 0,
+     "options": [],
+     "img": "images/mxbxirz2.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
      "hidden": false
     }
    ]
