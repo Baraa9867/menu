@@ -119,6 +119,18 @@
      "allergens": [],
      "soldOut": true,
      "hidden": false
+    },
+    {
+     "id": "imxbysxq4si2",
+     "name": "patates kızartması 100 gr",
+     "desc": "",
+     "price": 100,
+     "options": [],
+     "img": "images/mxbytfv7.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
     }
    ]
   }
