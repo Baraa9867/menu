@@ -48,6 +48,30 @@
      "allergens": [],
      "soldOut": true,
      "hidden": false
+    },
+    {
+     "id": "imxbyn0udkil",
+     "name": "coca Cola 330ml",
+     "desc": "",
+     "price": 80,
+     "options": [],
+     "img": "images/mxbyncws.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
+    },
+    {
+     "id": "imxbynio1rcx",
+     "name": "ayran 200ml",
+     "desc": "",
+     "price": 50,
+     "options": [],
+     "img": "images/mxbynrqi.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
     }
    ]
   },
