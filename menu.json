@@ -20,11 +20,116 @@
  },
  "categories": [
   {
-   "id": "cmxbxbbbv1j4",
-   "name": "burger",
-   "icon": "🍔",
+   "id": "cmxbygt2jle0",
+   "name": "menü",
+   "icon": "🍽",
    "hidden": false,
-   "items": []
+   "items": [
+    {
+     "id": "imxbygzsiuhf",
+     "name": "çıtır rol",
+     "desc": "",
+     "price": 225,
+     "options": [],
+     "img": "images/mxbyh4ny.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxbz0bx8c77",
+     "name": "klasik takos",
+     "desc": "",
+     "price": 225,
+     "options": [],
+     "img": "images/mxbzi0kf.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxbyzh2ut1a",
+     "name": "cheddarlı takos",
+     "desc": "",
+     "price": 275,
+     "options": [],
+     "img": "images/mxbz04fr.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxbysxq4si2",
+     "name": "patates kızartması 100 gr",
+     "desc": "",
+     "price": 100,
+     "options": [],
+     "img": "images/mxbytfv7.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "cmxbxdu8yhqv",
+   "name": "kampanyalar",
+   "icon": "🍽",
+   "hidden": false,
+   "items": [
+    {
+     "id": "imxbxijb638y",
+     "name": "menüler ve kampanyalar",
+     "desc": "",
+     "price": 200,
+     "options": [],
+     "img": "images/mxbxirz2.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxc00yencvp",
+     "name": "takos menü",
+     "desc": "",
+     "price": 200,
+     "options": [],
+     "img": "images/mxc018lq.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxbzzdunefz",
+     "name": "crispy burger menü",
+     "desc": "",
+     "price": 300,
+     "options": [],
+     "img": "images/mxbzzlju.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxc00555yed",
+     "name": "Big Mac burger menü",
+     "desc": "",
+     "price": 325,
+     "options": [],
+     "img": "images/mxc00bf2.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
   },
   {
    "id": "c6",
@@ -88,80 +193,11 @@
    ]
   },
   {
-   "id": "cmxbxdu8yhqv",
-   "name": "kampanyalar",
-   "icon": "🍽",
+   "id": "cmxbxbbbv1j4",
+   "name": "burger",
+   "icon": "🍔",
    "hidden": false,
-   "items": [
-    {
-     "id": "imxbxijb638y",
-     "name": "menüler ve kampanyalar",
-     "desc": "",
-     "price": 200,
-     "options": [],
-     "img": "images/mxbxirz2.jpg",
-     "tags": [],
-     "allergens": [],
-     "soldOut": false,
-     "hidden": false
-    }
-   ]
-  },
-  {
-   "id": "cmxbygt2jle0",
-   "name": "menü",
-   "icon": "🍽",
-   "hidden": false,
-   "items": [
-    {
-     "id": "imxbygzsiuhf",
-     "name": "çıtır rol",
-     "desc": "",
-     "price": 225,
-     "options": [],
-     "img": "images/mxbyh4ny.jpg",
-     "tags": [],
-     "allergens": [],
-     "soldOut": false,
-     "hidden": false
-    },
-    {
-     "id": "imxbz0bx8c77",
-     "name": "klasik takos",
-     "desc": "",
-     "price": 225,
-     "options": [],
-     "img": "images/mxbzi0kf.jpg",
-     "tags": [],
-     "allergens": [],
-     "soldOut": false,
-     "hidden": false
-    },
-    {
-     "id": "imxbyzh2ut1a",
-     "name": "cheddarlı takos",
-     "desc": "",
-     "price": 275,
-     "options": [],
-     "img": "images/mxbz04fr.jpg",
-     "tags": [],
-     "allergens": [],
-     "soldOut": false,
-     "hidden": false
-    },
-    {
-     "id": "imxbysxq4si2",
-     "name": "patates kızartması 100 gr",
-     "desc": "",
-     "price": 100,
-     "options": [],
-     "img": "images/mxbytfv7.jpg",
-     "tags": [],
-     "allergens": [],
-     "soldOut": false,
-     "hidden": false
-    }
-   ]
+   "items": []
   }
  ]
 }
