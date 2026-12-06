@@ -24,7 +24,20 @@
    "name": "İçecekler",
    "icon": "🥤",
    "hidden": false,
-   "items": []
+   "items": [
+    {
+     "id": "imxbylj38t8o",
+     "name": "Fanta 330ml",
+     "desc": "",
+     "price": 80,
+     "options": [],
+     "img": "images/mxbylzmx.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": true,
+     "hidden": false
+    }
+   ]
   },
   {
    "id": "cmxbxbbbv1j4",
