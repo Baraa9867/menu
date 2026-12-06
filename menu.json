@@ -72,6 +72,42 @@
      "allergens": [],
      "soldOut": false,
      "hidden": false
+    },
+    {
+     "id": "imxc0t8adkkh",
+     "name": "patates kızartması 200. Gr",
+     "desc": "",
+     "price": 200,
+     "options": [],
+     "img": "images/mxc0tb7x.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxc0uewg5w6",
+     "name": "5li soğan halkası",
+     "desc": "",
+     "price": 100,
+     "options": [],
+     "img": "images/mxc0uiei.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxc0uye1gjg",
+     "name": "10lu soğan halkası",
+     "desc": "",
+     "price": 200,
+     "options": [],
+     "img": "images/mxc0v2hw.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
     }
    ]
   },
