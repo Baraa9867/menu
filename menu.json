@@ -30,7 +30,12 @@
      "name": "Fanta 330ml",
      "desc": "",
      "price": 80,
-     "options": [],
+     "options": [
+      {
+       "label": "büyük",
+       "price": 80
+      }
+     ],
      "img": "images/mxbylzmx.jpg",
      "tags": [],
      "allergens": [],
