@@ -108,6 +108,42 @@
      "allergens": [],
      "soldOut": false,
      "hidden": false
+    },
+    {
+     "id": "imxdiw9i36wq",
+     "name": "Big Mac burger",
+     "desc": "",
+     "price": 275,
+     "options": [],
+     "img": "images/mxdiweif.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxdix6o9ds5",
+     "name": "crispy burger",
+     "desc": "",
+     "price": 250,
+     "options": [],
+     "img": "images/mxdix9a2.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "imxdiyumzd8z",
+     "name": "dublex cheddarlı Big Mac",
+     "desc": "",
+     "price": 325,
+     "options": [],
+     "img": "images/mxdiywqx.jpg",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
     }
    ]
   },
